@@ -1,0 +1,11 @@
+name: TimeGraphic
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  screens:
+    uses: gunoo-p/TimeGraphic/.github/workflows/screens.yml@gunoo-p/dev
+    with:
+      shots: 3
+      timegraphic-ref: gunoo-p/dev
